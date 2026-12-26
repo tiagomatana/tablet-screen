@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Tablet Screen</string>
+    <string name="waiting">Aguardando o PC…\nConecte o cabo USB e rode tablet_screen.py</string>
+</resources>
