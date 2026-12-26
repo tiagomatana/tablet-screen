@@ -1,0 +1,5 @@
+# Only Python dependency of the host. Ubuntu Desktop already ships it as python3-gi,
+# so you normally do NOT need pip. Installing it with pip compiles it and needs
+# system headers (libgirepository, libcairo). GStreamer, PipeWire and adb are system
+# packages, not Python ones: see install.sh.
+PyGObject>=3.42

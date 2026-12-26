@@ -47,6 +47,23 @@ cd tablet-screen
 Confirme que a sessão é Wayland: `echo $XDG_SESSION_TYPE` deve responder `wayland`.
 Se responder `x11`, saia da sessão e, na tela de login, escolha a sessão **Ubuntu** (engrenagem no canto).
 
+#### Alternativa: sem instalar nada
+
+O Ubuntu Desktop já traz Python, GStreamer e PipeWire; só o `adb` costuma faltar. O `run.sh` usa o `adb`
+do sistema e, se não houver, baixa o portátil do Google para `.platform-tools/`, sem `sudo`
+(sujeito aos [termos do Android SDK](https://developer.android.com/studio/terms)):
+
+```bash
+./run.sh
+```
+
+Se `.platform-tools/adb devices` mostrar `no permissions`, faltam as regras USB: `sudo apt install adb`.
+Sem git, baixe o projeto com:
+
+```bash
+wget -qO- https://github.com/tiagomatana/tablet-screen/archive/refs/heads/main.tar.gz | tar xz
+```
+
 ### 2. Tablet: ativar a depuração USB
 
 1. Configurações → Sobre o tablet → Informações de software.
@@ -87,7 +104,7 @@ Também dá para abrir a pasta `android/` no Android Studio e clicar em *Run*.
 ## Uso
 
 ```bash
-python3 host/tablet_screen.py
+./run.sh          # ou: python3 host/tablet_screen.py
 ```
 
 Abra o app **Tablet Screen** no tablet. A ordem não importa: o app tenta reconectar a cada segundo.
