@@ -57,6 +57,10 @@ do sistema e, se não houver, baixa o portátil do Google para `.platform-tools/
 ./run.sh
 ```
 
+Se faltarem pacotes do GStreamer, o `run.sh` também os baixa do repositório do Ubuntu e extrai em
+`.deps/`, sem instalar no sistema. Pode passar de 500 MB numa instalação muito enxuta. Depois de
+atualizar o Ubuntu, apague `.deps/` para baixar de novo.
+
 Se `.platform-tools/adb devices` mostrar `no permissions`, faltam as regras USB: `sudo apt install adb`.
 Sem git, baixe o projeto com:
 

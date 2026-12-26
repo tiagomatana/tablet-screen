@@ -320,7 +320,7 @@ def main():
     missing = [e for e in ("pipewiresrc", "videoconvert", "h264parse", "appsink")
                if not Gst.ElementFactory.find(e)]
     if missing:
-        raise SystemExit(f"missing GStreamer elements {missing}: run ./install.sh")
+        raise SystemExit(f"missing GStreamer elements {missing}: use ./run.sh or ./install.sh")
     if os.environ.get("XDG_SESSION_TYPE") == "x11":
         raise SystemExit("X11 session: log out and pick the Wayland (default Ubuntu) session")
     encoder = pick_encoder(encoder_candidates())

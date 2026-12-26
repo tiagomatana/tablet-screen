@@ -10,3 +10,4 @@ android/local.properties
 .idea/
 .claude/
 .platform-tools/
+.deps*/
