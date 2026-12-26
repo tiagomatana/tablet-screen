@@ -58,7 +58,9 @@ Confira no PC: `adb devices` deve listar o aparelho como `device` (não `unautho
 
 ### 3. Compilar e instalar o app
 
-O APK não está no repositório; compile uma vez.
+**APK pronto:** baixe `tablet-screen-1.0.apk` em
+[Releases](https://github.com/tiagomatana/tablet-screen/releases) e instale com
+`adb install tablet-screen-1.0.apk`. Se preferir compilar, siga abaixo.
 
 Requisitos: JDK 17 ou mais novo (`sudo apt install openjdk-21-jdk`; no 22.04 use `openjdk-17-jdk`) e o
 Android SDK com `platforms;android-35` e `build-tools;34.0.0`.
