@@ -180,3 +180,7 @@ cd android && ./gradlew assembleDebug # compila o app
 ```
 
 Protocolo, decisões técnicas e armadilhas do Mutter: [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md).
+
+## Licença
+
+[MIT](LICENSE)
